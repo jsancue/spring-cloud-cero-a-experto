@@ -1,0 +1,19 @@
+package com.jsancue.employee_service.model;
+
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@Builder
+@NoArgsConstructor
+@AllArgsConstructor
+public class Employee {
+
+    private Long id;
+    private Long departmentId;
+    private String name;
+    private String position;
+
+}
